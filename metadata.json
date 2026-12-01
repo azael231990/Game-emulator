@@ -1,0 +1,6 @@
+{
+  "name": "ArachneWin",
+  "description": "A Windows x86/PE compatibility emulator and container workstation tuned for Spiderweb Software CRPGs on Android.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
